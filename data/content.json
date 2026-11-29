@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-28T17:51:50.069Z",
+  "updatedAt": "2026-11-29T18:22:53.511Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "O TEMPO NÃO EXISTE!",
+      "title": "SARADA E BORUTO SOLARAM CODE! SASUKE VOLTOU? [#BorutoTBV Capítulo 39]",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=mp6nctCzH38",
-      "publishedAt": "2026-11-28",
+      "url": "https://www.youtube.com/watch?v=3yHFlY7YIN4",
+      "publishedAt": "2026-11-29",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "O TEMPO NÃO EXISTE!",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/watch?v=mp6nctCzH38",
+      "publishedAt": "2026-11-28",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "MAGNETO vs DESTINO - NOVO TEASER INSANO!",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/watch?v=48JPw6IkI6A",
       "publishedAt": "2026-11-14",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "VAZOU O CAST DOS NOVOS X-MEN DA MARVEL!",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=_dGWHGlhcGk",
-      "publishedAt": "2026-11-13",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
