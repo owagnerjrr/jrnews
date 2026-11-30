@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-29T18:22:53.511Z",
+  "updatedAt": "2026-11-30T22:59:24.847Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "SARADA E BORUTO SOLARAM CODE! SASUKE VOLTOU? [#BorutoTBV Capítulo 39]",
+      "title": "O QUE ACONTECEU COM A TECTOY? A EMPRESA QUE FEZ O BRASIL AMAR A SEGA!",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=3yHFlY7YIN4",
-      "publishedAt": "2026-11-29",
+      "url": "https://www.youtube.com/watch?v=CrzyLoctC-M",
+      "publishedAt": "2026-11-30",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "SARADA E BORUTO SOLARAM CODE! SASUKE VOLTOU? [#BorutoTBV Capítulo 39]",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/watch?v=3yHFlY7YIN4",
+      "publishedAt": "2026-11-29",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "O TEMPO NÃO EXISTE!",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/watch?v=EzcaeXGRWvU",
       "publishedAt": "2026-11-15",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "PUTZ, NETFLIX...",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=48JPw6IkI6A",
-      "publishedAt": "2026-11-14",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
