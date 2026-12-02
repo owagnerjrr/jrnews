@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-30T22:59:24.847Z",
+  "updatedAt": "2026-12-02T07:23:08.322Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "O QUE ACONTECEU COM A TECTOY? A EMPRESA QUE FEZ O BRASIL AMAR A SEGA!",
+      "title": "INDO ATRÁS DOS ALIENS NO GTA VI",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=CrzyLoctC-M",
-      "publishedAt": "2026-11-30",
+      "url": "https://www.youtube.com/watch?v=6-3AcvkH07E",
+      "publishedAt": "2026-12-02",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "O QUE ACONTECEU COM A TECTOY? A EMPRESA QUE FEZ O BRASIL AMAR A SEGA!",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/watch?v=CrzyLoctC-M",
+      "publishedAt": "2026-11-30",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "SARADA E BORUTO SOLARAM CODE! SASUKE VOLTOU? [#BorutoTBV Capítulo 39]",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/shorts/UoveLsRAjZY",
       "publishedAt": "2026-11-16",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "A IA HACKEOU O SWITCH 2 E A NINTENDO DEU O TROCO!",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=EzcaeXGRWvU",
-      "publishedAt": "2026-11-15",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
