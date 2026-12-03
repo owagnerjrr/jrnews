@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-02T07:23:08.322Z",
+  "updatedAt": "2026-12-03T12:08:46.680Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "INDO ATRÁS DOS ALIENS NO GTA VI",
+      "title": "FINALMENTE ENCONTRANDO O PÉ GRANDE NO GTA VI",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=6-3AcvkH07E",
-      "publishedAt": "2026-12-02",
+      "url": "https://www.youtube.com/watch?v=SWZdX_i_x3s",
+      "publishedAt": "2026-12-03",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "INDO ATRÁS DOS ALIENS NO GTA VI",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/watch?v=6-3AcvkH07E",
+      "publishedAt": "2026-12-02",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "O QUE ACONTECEU COM A TECTOY? A EMPRESA QUE FEZ O BRASIL AMAR A SEGA!",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/watch?v=9GP3BLC_6Og",
       "publishedAt": "2026-11-17",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "CONFIRMADO O NOVO 007 E VAI SER O BATMAN!",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/UoveLsRAjZY",
-      "publishedAt": "2026-11-16",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
