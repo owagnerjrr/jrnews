@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-03T12:08:46.680Z",
+  "updatedAt": "2026-12-04T18:32:39.295Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "FINALMENTE ENCONTRANDO O PÉ GRANDE NO GTA VI",
+      "title": "O DOUTOR DESTINO QUER O PODER DO SENTINELA?",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=SWZdX_i_x3s",
-      "publishedAt": "2026-12-03",
+      "url": "https://www.youtube.com/shorts/0fcSMciwIws",
+      "publishedAt": "2026-12-04",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "FINALMENTE ENCONTRANDO O PÉ GRANDE NO GTA VI",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/watch?v=SWZdX_i_x3s",
+      "publishedAt": "2026-12-03",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "INDO ATRÁS DOS ALIENS NO GTA VI",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/shorts/gjgS9rfKMpk",
       "publishedAt": "2026-11-18",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "POUSO INACREDITÁVEL - A NAVE FOI NO ESPAÇO E VOLTOU PELA 1⁰ VEZ NA HISTÓRIA",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=9GP3BLC_6Og",
-      "publishedAt": "2026-11-17",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
