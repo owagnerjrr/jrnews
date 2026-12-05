@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-04T18:32:39.295Z",
+  "updatedAt": "2026-12-05T18:30:45.300Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "O DOUTOR DESTINO QUER O PODER DO SENTINELA?",
+      "title": "MELHOR JOGO DA HISTÓRIA? GTA VI - gameplay #03",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/0fcSMciwIws",
-      "publishedAt": "2026-12-04",
+      "url": "https://www.youtube.com/watch?v=QTp41cmcO3w",
+      "publishedAt": "2026-12-05",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "O DOUTOR DESTINO QUER O PODER DO SENTINELA?",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/shorts/0fcSMciwIws",
+      "publishedAt": "2026-12-04",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "FINALMENTE ENCONTRANDO O PÉ GRANDE NO GTA VI",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/watch?v=-rDJSmYUb2I",
       "publishedAt": "2026-11-19",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "ESSA IA CRIOU UM JOGO DO ZERO EM POUCAS HORAS",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/gjgS9rfKMpk",
-      "publishedAt": "2026-11-18",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
