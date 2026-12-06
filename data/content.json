@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-05T18:30:45.300Z",
+  "updatedAt": "2026-12-06T18:22:55.416Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "MELHOR JOGO DA HISTÓRIA? GTA VI - gameplay #03",
+      "title": "O DOUTOR DESTINO VAI ESTAR NESSA CENA EM VINGADORES",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=QTp41cmcO3w",
-      "publishedAt": "2026-12-05",
+      "url": "https://www.youtube.com/shorts/OcDpjnkZGX4",
+      "publishedAt": "2026-12-06",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "MELHOR JOGO DA HISTÓRIA? GTA VI - gameplay #03",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/watch?v=QTp41cmcO3w",
+      "publishedAt": "2026-12-05",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "O DOUTOR DESTINO QUER O PODER DO SENTINELA?",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/watch?v=IrgGaXCV0Ww",
       "publishedAt": "2026-11-20",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "THOR VAI GANHAR A ODIN FORCE E O RAIO AMARELO É A PROVA",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=-rDJSmYUb2I",
-      "publishedAt": "2026-11-19",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
