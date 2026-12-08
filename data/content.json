@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-07T23:27:12.178Z",
+  "updatedAt": "2026-12-08T21:38:09.137Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "O HOMEM ARANHA ABSOLUTE DA MARVEL FICOU BIZARRO",
+      "title": "O PÉ DE ELEFANTE DE CHERNOBYL SE QUEBROU! É O APOCALIPSE?",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/O8MLVoDxTVQ",
-      "publishedAt": "2026-12-07",
+      "url": "https://www.youtube.com/watch?v=TW-t5mvSdZQ",
+      "publishedAt": "2026-12-08",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "O HOMEM ARANHA ABSOLUTE DA MARVEL FICOU BIZARRO",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/shorts/O8MLVoDxTVQ",
+      "publishedAt": "2026-12-07",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "O DOUTOR DESTINO VAI ESTAR NESSA CENA EM VINGADORES",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/shorts/EMCgzifnt30",
       "publishedAt": "2026-11-22",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "A HBO ESTRAGOU HARRY POTTER?",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=i1sOd4hdvgw",
-      "publishedAt": "2026-11-21",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
