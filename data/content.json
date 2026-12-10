@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-08T21:38:09.137Z",
+  "updatedAt": "2026-12-10T00:26:35.936Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "O PÉ DE ELEFANTE DE CHERNOBYL SE QUEBROU! É O APOCALIPSE?",
+      "title": "POSTERS DE DOOMSDAY REVELARAM A HISTÓRIA DO FILME! SUE VAI TRAIR O REED COM O NAMOR?",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=TW-t5mvSdZQ",
-      "publishedAt": "2026-12-08",
+      "url": "https://www.youtube.com/watch?v=CbaNhLwxEcU",
+      "publishedAt": "2026-12-10",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "O PÉ DE ELEFANTE DE CHERNOBYL SE QUEBROU! É O APOCALIPSE?",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/watch?v=TW-t5mvSdZQ",
+      "publishedAt": "2026-12-08",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "O HOMEM ARANHA ABSOLUTE DA MARVEL FICOU BIZARRO",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/watch?v=Js6XYTp0d74",
       "publishedAt": "2026-11-23",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "A PRIMEIRA VEZ QUE O FOGUETE DEU RÉ E ENCAIXOU NA TORRE",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/EMCgzifnt30",
-      "publishedAt": "2026-11-22",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
