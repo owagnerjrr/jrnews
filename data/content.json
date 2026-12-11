@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-10T00:26:35.936Z",
+  "updatedAt": "2026-12-11T02:57:08.009Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "POSTERS DE DOOMSDAY REVELARAM A HISTÓRIA DO FILME! SUE VAI TRAIR O REED COM O NAMOR?",
+      "title": "DESCOBRINDO TODOS OS EASTER EGGS DO CAPITULO 3 DO GTA VI",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=CbaNhLwxEcU",
-      "publishedAt": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=Qbru3CaOURw",
+      "publishedAt": "2026-12-11",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "POSTERS DE DOOMSDAY REVELARAM A HISTÓRIA DO FILME! SUE VAI TRAIR O REED COM O NAMOR?",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/watch?v=CbaNhLwxEcU",
+      "publishedAt": "2026-12-10",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "O PÉ DE ELEFANTE DE CHERNOBYL SE QUEBROU! É O APOCALIPSE?",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/watch?v=vOawr9pAmCg",
       "publishedAt": "2026-11-24",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "REACT DO TRAILER FINAL - VINGADORES: DOUTOR DESTINO",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=Js6XYTp0d74",
-      "publishedAt": "2026-11-23",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
