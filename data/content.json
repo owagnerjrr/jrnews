@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-11T02:57:08.009Z",
+  "updatedAt": "2026-12-12T02:57:21.156Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "DESCOBRINDO TODOS OS EASTER EGGS DO CAPITULO 3 DO GTA VI",
+      "title": "A PROCURA DO DEMÔNIO DO GTA VI",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=Qbru3CaOURw",
-      "publishedAt": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=7NAK64uOgRk",
+      "publishedAt": "2026-12-12",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "DESCOBRINDO TODOS OS EASTER EGGS DO CAPITULO 3 DO GTA VI",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/watch?v=Qbru3CaOURw",
+      "publishedAt": "2026-12-11",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "POSTERS DE DOOMSDAY REVELARAM A HISTÓRIA DO FILME! SUE VAI TRAIR O REED COM O NAMOR?",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/shorts/OAwOUFQC8f0",
       "publishedAt": "2026-11-25",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "ASSISTI EU SOU O ROCKY - MINHA OPINIÃO SINCERA",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=vOawr9pAmCg",
-      "publishedAt": "2026-11-24",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
