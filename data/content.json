@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-12T02:57:21.156Z",
+  "updatedAt": "2026-12-13T01:39:46.346Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "A PROCURA DO DEMÔNIO DO GTA VI",
+      "title": "A PROCURA DO DEMÔNIO DO GTA VI (PARTE 2)",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=7NAK64uOgRk",
-      "publishedAt": "2026-12-12",
+      "url": "https://www.youtube.com/watch?v=OwRHKjZ-tUE",
+      "publishedAt": "2026-12-13",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "A PROCURA DO DEMÔNIO DO GTA VI",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/watch?v=7NAK64uOgRk",
+      "publishedAt": "2026-12-12",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "DESCOBRINDO TODOS OS EASTER EGGS DO CAPITULO 3 DO GTA VI",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/shorts/yXVD28ruAUA",
       "publishedAt": "2026-11-26",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "SE ALISTOU NO EXÉRCITO PRA JOGAR GTA 6 POR MAIS TEMPO",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/OAwOUFQC8f0",
-      "publishedAt": "2026-11-25",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
