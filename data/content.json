@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-13T01:39:46.346Z",
+  "updatedAt": "2026-12-14T01:27:29.746Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "A PROCURA DO DEMÔNIO DO GTA VI (PARTE 2)",
+      "title": "ENCONTREI O MEPHISTO NO GTA VI",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=OwRHKjZ-tUE",
-      "publishedAt": "2026-12-13",
+      "url": "https://www.youtube.com/watch?v=arLMRK3yMuo",
+      "publishedAt": "2026-12-14",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "A PROCURA DO DEMÔNIO DO GTA VI (PARTE 2)",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/watch?v=OwRHKjZ-tUE",
+      "publishedAt": "2026-12-13",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "A PROCURA DO DEMÔNIO DO GTA VI",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/watch?v=RJl3l8EYVDY",
       "publishedAt": "2026-11-27",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "ROBERT PATTINSON GANHO 1 MILHÃO PARA O 007 ATÉ AGORA",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/yXVD28ruAUA",
-      "publishedAt": "2026-11-26",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
