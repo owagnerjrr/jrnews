@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T04:35:42.645Z",
+  "updatedAt": "2026-12-16T19:43:11.598Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "THOR COM ODIN FORCE CONFIRMADO?",
+      "title": "QUEM É O VERDADEIRO DOUTOR DESTINO?",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/6k5YX56n9l0",
+      "url": "https://www.youtube.com/shorts/JKCpx4WlD7c",
       "publishedAt": "2026-12-16",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "THOR COM ODIN FORCE CONFIRMADO?",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/shorts/6k5YX56n9l0",
+      "publishedAt": "2026-12-16",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "ENCONTREI O MEPHISTO NO GTA VI",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/watch?v=3yHFlY7YIN4",
       "publishedAt": "2026-11-29",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "O TEMPO NÃO EXISTE!",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=mp6nctCzH38",
-      "publishedAt": "2026-11-28",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
