@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-15T07:10:58.340Z",
+  "updatedAt": "2026-12-16T04:35:42.645Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
+    {
+      "title": "THOR COM ODIN FORCE CONFIRMADO?",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/shorts/6k5YX56n9l0",
+      "publishedAt": "2026-12-16",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
+    },
     {
       "title": "Novidades do PlayStation Blog",
       "summary": "Atualização oficial monitorada pelo Jr News para a editoria de games.",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/watch?v=mp6nctCzH38",
       "publishedAt": "2026-11-28",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "MAGNETO vs DESTINO - NOVO TEASER INSANO!",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=RJl3l8EYVDY",
-      "publishedAt": "2026-11-27",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
