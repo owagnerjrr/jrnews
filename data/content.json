@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-16T19:43:11.598Z",
+  "updatedAt": "2026-12-17T16:08:51.571Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "QUEM É O VERDADEIRO DOUTOR DESTINO?",
+      "title": "QUEM SERIA O MELHOR CAPITÃO AMÉRICA?",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/JKCpx4WlD7c",
-      "publishedAt": "2026-12-16",
+      "url": "https://www.youtube.com/shorts/8zEXNGDdxq0",
+      "publishedAt": "2026-12-17",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "QUEM É O VERDADEIRO DOUTOR DESTINO?",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/shorts/JKCpx4WlD7c",
+      "publishedAt": "2026-12-16",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "THOR COM ODIN FORCE CONFIRMADO?",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/watch?v=CrzyLoctC-M",
       "publishedAt": "2026-11-30",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "SARADA E BORUTO SOLARAM CODE! SASUKE VOLTOU? [#BorutoTBV Capítulo 39]",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=3yHFlY7YIN4",
-      "publishedAt": "2026-11-29",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
