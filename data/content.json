@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-17T16:08:51.571Z",
+  "updatedAt": "2026-12-18T15:59:08.755Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "QUEM SERIA O MELHOR CAPITÃO AMÉRICA?",
+      "title": "O QUE SÃO AS INCURSÕES DO DOUTOR DESTINO EM VINGADORES",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/8zEXNGDdxq0",
-      "publishedAt": "2026-12-17",
+      "url": "https://www.youtube.com/shorts/pIqwvbi9NZo",
+      "publishedAt": "2026-12-18",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "QUEM SERIA O MELHOR CAPITÃO AMÉRICA?",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/shorts/8zEXNGDdxq0",
+      "publishedAt": "2026-12-17",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "QUEM É O VERDADEIRO DOUTOR DESTINO?",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/watch?v=6-3AcvkH07E",
       "publishedAt": "2026-12-02",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "O QUE ACONTECEU COM A TECTOY? A EMPRESA QUE FEZ O BRASIL AMAR A SEGA!",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=CrzyLoctC-M",
-      "publishedAt": "2026-11-30",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
