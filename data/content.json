@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-18T15:59:08.755Z",
+  "updatedAt": "2026-12-19T15:15:25.702Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "O QUE SÃO AS INCURSÕES DO DOUTOR DESTINO EM VINGADORES",
+      "title": "OS ACERTOS DE VINGADORES DOOMSDAY",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/pIqwvbi9NZo",
-      "publishedAt": "2026-12-18",
+      "url": "https://www.youtube.com/shorts/P2MSqk3R_-s",
+      "publishedAt": "2026-12-19",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "O QUE SÃO AS INCURSÕES DO DOUTOR DESTINO EM VINGADORES",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/shorts/pIqwvbi9NZo",
+      "publishedAt": "2026-12-18",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "QUEM SERIA O MELHOR CAPITÃO AMÉRICA?",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/watch?v=SWZdX_i_x3s",
       "publishedAt": "2026-12-03",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "INDO ATRÁS DOS ALIENS NO GTA VI",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=6-3AcvkH07E",
-      "publishedAt": "2026-12-02",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
