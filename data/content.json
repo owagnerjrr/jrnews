@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-19T15:15:25.702Z",
+  "updatedAt": "2026-12-20T15:28:36.335Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "OS ACERTOS DE VINGADORES DOOMSDAY",
+      "title": "OS DEFEITOS DE VINGADORES DOOMSDAY",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/P2MSqk3R_-s",
-      "publishedAt": "2026-12-19",
+      "url": "https://www.youtube.com/shorts/TBNUq1BzC58",
+      "publishedAt": "2026-12-20",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "OS ACERTOS DE VINGADORES DOOMSDAY",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/shorts/P2MSqk3R_-s",
+      "publishedAt": "2026-12-19",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "O QUE SÃO AS INCURSÕES DO DOUTOR DESTINO EM VINGADORES",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/shorts/0fcSMciwIws",
       "publishedAt": "2026-12-04",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "FINALMENTE ENCONTRANDO O PÉ GRANDE NO GTA VI",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=SWZdX_i_x3s",
-      "publishedAt": "2026-12-03",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
