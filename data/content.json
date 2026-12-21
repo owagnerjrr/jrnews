@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-20T15:28:36.335Z",
+  "updatedAt": "2026-12-21T19:36:29.451Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "OS DEFEITOS DE VINGADORES DOOMSDAY",
+      "title": "OS SIMPSONS PREVIRAM A ALEXA ESPIONANDO",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/TBNUq1BzC58",
-      "publishedAt": "2026-12-20",
+      "url": "https://www.youtube.com/shorts/E6FU4pXLXwY",
+      "publishedAt": "2026-12-21",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "OS DEFEITOS DE VINGADORES DOOMSDAY",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/shorts/TBNUq1BzC58",
+      "publishedAt": "2026-12-20",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "OS ACERTOS DE VINGADORES DOOMSDAY",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/watch?v=QTp41cmcO3w",
       "publishedAt": "2026-12-05",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "O DOUTOR DESTINO QUER O PODER DO SENTINELA?",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/0fcSMciwIws",
-      "publishedAt": "2026-12-04",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
