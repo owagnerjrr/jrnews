@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-21T19:36:29.451Z",
+  "updatedAt": "2026-12-22T17:18:18.336Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "OS SIMPSONS PREVIRAM A ALEXA ESPIONANDO",
+      "title": "TIERLIST DEFINITIVA - VINGADORES DOOMSDAY [Com Spoilers]",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/E6FU4pXLXwY",
-      "publishedAt": "2026-12-21",
+      "url": "https://www.youtube.com/watch?v=_-mBkuCmlow",
+      "publishedAt": "2026-12-22",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "OS SIMPSONS PREVIRAM A ALEXA ESPIONANDO",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/shorts/E6FU4pXLXwY",
+      "publishedAt": "2026-12-21",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "OS DEFEITOS DE VINGADORES DOOMSDAY",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/shorts/OcDpjnkZGX4",
       "publishedAt": "2026-12-06",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "MELHOR JOGO DA HISTÓRIA? GTA VI - gameplay #03",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=QTp41cmcO3w",
-      "publishedAt": "2026-12-05",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
