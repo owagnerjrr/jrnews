@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-22T17:18:18.336Z",
+  "updatedAt": "2026-12-23T16:56:08.256Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "TIERLIST DEFINITIVA - VINGADORES DOOMSDAY [Com Spoilers]",
+      "title": "POR QUE TODOS ODEIAM O PEDRO PASCAL MAS ADORAM O ROBERT PATTINSON?",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=_-mBkuCmlow",
-      "publishedAt": "2026-12-22",
+      "url": "https://www.youtube.com/watch?v=nNF05tWUmuI",
+      "publishedAt": "2026-12-23",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "TIERLIST DEFINITIVA - VINGADORES DOOMSDAY [Com Spoilers]",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/watch?v=_-mBkuCmlow",
+      "publishedAt": "2026-12-22",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "OS SIMPSONS PREVIRAM A ALEXA ESPIONANDO",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/shorts/O8MLVoDxTVQ",
       "publishedAt": "2026-12-07",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "O DOUTOR DESTINO VAI ESTAR NESSA CENA EM VINGADORES",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/OcDpjnkZGX4",
-      "publishedAt": "2026-12-06",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
