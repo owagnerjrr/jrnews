@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-23T16:56:08.256Z",
+  "updatedAt": "2026-12-24T16:54:56.621Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "POR QUE TODOS ODEIAM O PEDRO PASCAL MAS ADORAM O ROBERT PATTINSON?",
+      "title": "OS OUTROS X-MEN EM DOOMSDAY",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=nNF05tWUmuI",
-      "publishedAt": "2026-12-23",
+      "url": "https://www.youtube.com/shorts/hTtGzXS07VY",
+      "publishedAt": "2026-12-24",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "POR QUE TODOS ODEIAM O PEDRO PASCAL MAS ADORAM O ROBERT PATTINSON?",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/watch?v=nNF05tWUmuI",
+      "publishedAt": "2026-12-23",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "TIERLIST DEFINITIVA - VINGADORES DOOMSDAY [Com Spoilers]",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/watch?v=TW-t5mvSdZQ",
       "publishedAt": "2026-12-08",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "O HOMEM ARANHA ABSOLUTE DA MARVEL FICOU BIZARRO",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/O8MLVoDxTVQ",
-      "publishedAt": "2026-12-07",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
