@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-26T15:57:44.165Z",
+  "updatedAt": "2026-12-27T16:44:10.884Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "O SENHOR DOS ANÉIS: A CAÇADA POR GOLLUM - ANÁLISE COMPLETA DO TRAILER",
+      "title": "ONDE OS GUARDIÕES DA GALÁXIA FORAM EM DOOMSDAY",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=tMicKniaSMI",
-      "publishedAt": "2026-12-26",
+      "url": "https://www.youtube.com/shorts/foR17zmgyQg",
+      "publishedAt": "2026-12-27",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "O SENHOR DOS ANÉIS: A CAÇADA POR GOLLUM - ANÁLISE COMPLETA DO TRAILER",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/watch?v=tMicKniaSMI",
+      "publishedAt": "2026-12-26",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "O JUSTICEIRO NAS GUERRAS SECRETAS",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/watch?v=7NAK64uOgRk",
       "publishedAt": "2026-12-12",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "DESCOBRINDO TODOS OS EASTER EGGS DO CAPITULO 3 DO GTA VI",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=Qbru3CaOURw",
-      "publishedAt": "2026-12-11",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
