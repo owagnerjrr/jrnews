@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-27T16:44:10.884Z",
+  "updatedAt": "2026-12-28T20:27:10.356Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "ONDE OS GUARDIÕES DA GALÁXIA FORAM EM DOOMSDAY",
+      "title": "BOMBA! BORUTO MATOU A SARADA? O MELHOR CAPÍTULO DE BORUTO TBV! [#BorutoTBV Análise Cap. 40]",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/foR17zmgyQg",
-      "publishedAt": "2026-12-27",
+      "url": "https://www.youtube.com/watch?v=Wa3OGQKrcsc",
+      "publishedAt": "2026-12-28",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "ONDE OS GUARDIÕES DA GALÁXIA FORAM EM DOOMSDAY",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/shorts/foR17zmgyQg",
+      "publishedAt": "2026-12-27",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "O SENHOR DOS ANÉIS: A CAÇADA POR GOLLUM - ANÁLISE COMPLETA DO TRAILER",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/watch?v=OwRHKjZ-tUE",
       "publishedAt": "2026-12-13",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "A PROCURA DO DEMÔNIO DO GTA VI",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=7NAK64uOgRk",
-      "publishedAt": "2026-12-12",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
