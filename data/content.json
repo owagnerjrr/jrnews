@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-28T20:27:10.356Z",
+  "updatedAt": "2026-12-29T17:37:32.825Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "BOMBA! BORUTO MATOU A SARADA? O MELHOR CAPÍTULO DE BORUTO TBV! [#BorutoTBV Análise Cap. 40]",
+      "title": "O CAVALEIRO DOS SETE REINOS – ANÁLISE DO TRAILER DA 2ª TEMPORADA",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=Wa3OGQKrcsc",
-      "publishedAt": "2026-12-28",
+      "url": "https://www.youtube.com/watch?v=blvvjYvAx6A",
+      "publishedAt": "2026-12-29",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "BOMBA! BORUTO MATOU A SARADA? O MELHOR CAPÍTULO DE BORUTO TBV! [#BorutoTBV Análise Cap. 40]",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/watch?v=Wa3OGQKrcsc",
+      "publishedAt": "2026-12-28",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "ONDE OS GUARDIÕES DA GALÁXIA FORAM EM DOOMSDAY",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/watch?v=arLMRK3yMuo",
       "publishedAt": "2026-12-14",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "A PROCURA DO DEMÔNIO DO GTA VI (PARTE 2)",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=OwRHKjZ-tUE",
-      "publishedAt": "2026-12-13",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
