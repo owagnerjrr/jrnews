@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30T17:22:54.196Z",
+  "updatedAt": "2026-12-31T17:36:26.146Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "DOUTOR DESTINO É O TONY STARK DA VIAGEM NO TEMPO DE ULTIMATO? [A Teoria mais insana de Doomsday]",
+      "title": "COMO O DESTINO ACHOU O LOKI EM DOOMSDAY",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/watch?v=CNRkwvOYDQ4",
-      "publishedAt": "2026-12-30",
+      "url": "https://www.youtube.com/shorts/TztQ26534Vs",
+      "publishedAt": "2026-12-31",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "DOUTOR DESTINO É O TONY STARK DA VIAGEM NO TEMPO DE ULTIMATO? [A Teoria mais insana de Doomsday]",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/watch?v=CNRkwvOYDQ4",
+      "publishedAt": "2026-12-30",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "O CAVALEIRO DOS SETE REINOS – ANÁLISE DO TRAILER DA 2ª TEMPORADA",
@@ -168,16 +178,6 @@
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/shorts/JKCpx4WlD7c",
-      "publishedAt": "2026-12-16",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "THOR COM ODIN FORCE CONFIRMADO?",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/6k5YX56n9l0",
       "publishedAt": "2026-12-16",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
