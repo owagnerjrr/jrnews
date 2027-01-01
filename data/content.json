@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-31T17:36:26.146Z",
+  "updatedAt": "2027-01-01T17:49:06.818Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "COMO O DESTINO ACHOU O LOKI EM DOOMSDAY",
+      "title": "O PLANO DO DOUTOR DESTINO NOS QUADRINHOS ERA BEM DIFERENTE",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/TztQ26534Vs",
-      "publishedAt": "2026-12-31",
+      "url": "https://www.youtube.com/shorts/ajVZlO0vOSE",
+      "publishedAt": "2027-01-01",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "COMO O DESTINO ACHOU O LOKI EM DOOMSDAY",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/shorts/TztQ26534Vs",
+      "publishedAt": "2026-12-31",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "DOUTOR DESTINO É O TONY STARK DA VIAGEM NO TEMPO DE ULTIMATO? [A Teoria mais insana de Doomsday]",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/shorts/8zEXNGDdxq0",
       "publishedAt": "2026-12-17",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "QUEM É O VERDADEIRO DOUTOR DESTINO?",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/JKCpx4WlD7c",
-      "publishedAt": "2026-12-16",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
