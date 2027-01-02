@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2027-01-01T17:49:06.818Z",
+  "updatedAt": "2027-01-02T16:41:58.790Z",
   "editorNote": "Atualizado automaticamente pelo GitHub Actions às 7h de Brasília.",
   "items": [
     {
-      "title": "O PLANO DO DOUTOR DESTINO NOS QUADRINHOS ERA BEM DIFERENTE",
+      "title": "O PIOR EPISÓDIO DO REMAKE? VACILO DA TOEI - Análise Ep. 12 DBS: Beerus",
       "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
       "category": "Vídeos",
       "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/ajVZlO0vOSE",
-      "publishedAt": "2027-01-01",
+      "url": "https://www.youtube.com/watch?v=c8vRgEVIpP8",
+      "publishedAt": "2027-01-02",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     },
@@ -31,6 +31,16 @@
       "publishedAt": "2026-05-19",
       "image": "./assets/thumb-games.svg",
       "tag": "Xbox"
+    },
+    {
+      "title": "O PLANO DO DOUTOR DESTINO NOS QUADRINHOS ERA BEM DIFERENTE",
+      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
+      "category": "Vídeos",
+      "source": "YouTube / Ei Nerd",
+      "url": "https://www.youtube.com/shorts/ajVZlO0vOSE",
+      "publishedAt": "2027-01-01",
+      "image": "./assets/thumb-video.svg",
+      "tag": "YouTube"
     },
     {
       "title": "COMO O DESTINO ACHOU O LOKI EM DOOMSDAY",
@@ -169,16 +179,6 @@
       "source": "YouTube / Ei Nerd",
       "url": "https://www.youtube.com/shorts/pIqwvbi9NZo",
       "publishedAt": "2026-12-18",
-      "image": "./assets/thumb-video.svg",
-      "tag": "YouTube"
-    },
-    {
-      "title": "QUEM SERIA O MELHOR CAPITÃO AMÉRICA?",
-      "summary": "Atualização automática via RSS do canal Ei Nerd para a área de cultura pop, filmes, séries, animes e games.",
-      "category": "Vídeos",
-      "source": "YouTube / Ei Nerd",
-      "url": "https://www.youtube.com/shorts/8zEXNGDdxq0",
-      "publishedAt": "2026-12-17",
       "image": "./assets/thumb-video.svg",
       "tag": "YouTube"
     }
